@@ -1,0 +1,7 @@
+.venv/
+out/
+.vscode/
+*.json
+*.exe
+*.txt
+!requirements.txt
